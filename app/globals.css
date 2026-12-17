@@ -329,3 +329,9 @@ body .welcome-introduction .welcome-events {
   color: #e0a3a0;
   font-style: italic;
 }
+
+/* Opening transition and reception highlight. */
+.invitation-reveal .opening-progress{position:relative;z-index:1;width:min(40%,150px);height:3px;margin-top:5px;border-radius:999px;background:#fff3dc55;overflow:hidden}
+.invitation-reveal .opening-progress span{display:block;width:0;height:100%;border-radius:inherit;background:#f1d5a8;box-shadow:0 0 8px #f1d5a8aa}
+.event-special-attraction{margin:15px 0 0;font-size:12px;line-height:1.5;letter-spacing:.02em;color:#f0d9ce}
+.event-special-attraction strong{color:#f1d5a8;font-size:14px;font-weight:700}
