@@ -33,6 +33,7 @@ export function selectHeroPhoto(html, random = Math.random) {
 export async function lookupHeroPhoto() {
   const url = new URL('https://drive.google.com/embeddedfolderview');
   url.searchParams.set('id', folderId);
+  url.searchParams.set('selection', String(Date.now()));
   const response = await fetch(url, { cache: 'no-store', signal: AbortSignal.timeout(6000) });
   if (!response.ok) throw new Error(`Google Drive returned ${response.status}`);
   return selectHeroPhoto(await response.text());

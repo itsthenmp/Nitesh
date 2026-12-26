@@ -335,3 +335,7 @@ body .welcome-introduction .welcome-events {
 .invitation-reveal .opening-progress span{display:block;width:0;height:100%;border-radius:inherit;background:#f1d5a8;box-shadow:0 0 8px #f1d5a8aa}
 .event-special-attraction{margin:15px 0 0;font-size:12px;line-height:1.5;letter-spacing:.02em;color:#f0d9ce}
 .event-special-attraction strong{color:#f1d5a8;font-size:14px;font-weight:700}
+
+/* Square travel photograph between the welcome quote and story link. */
+.welcome-travel-photo{width:min(100%,320px);aspect-ratio:1;margin:0 auto 26px;border:1px solid #d2a779;box-shadow:0 14px 32px #10081040}
+.welcome-travel-photo img{object-fit:cover;object-position:center}
