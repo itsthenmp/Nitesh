@@ -339,3 +339,7 @@ body .welcome-introduction .welcome-events {
 /* Square travel photograph between the welcome quote and story link. */
 .welcome-travel-photo{width:min(100%,320px);aspect-ratio:1;margin:0 auto 26px;border:1px solid #d2a779;box-shadow:0 14px 32px #10081040}
 .welcome-travel-photo img{object-fit:cover;object-position:center}
+
+/* Keep both map grips visible in the portrait welcome photo. */
+.hero-photo{height:clamp(340px,90vw,420px)}
+.hero-photo img{object-position:35% center}
